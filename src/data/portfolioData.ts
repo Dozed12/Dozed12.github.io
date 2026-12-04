@@ -173,6 +173,26 @@ export const TRACKS: Record<RoleTrackId, TrackData> = {
     ],
     projects: [
       {
+        title: 'Within',
+        subtitle: 'Web GIS and travel-time analysis',
+        period: 'Aug 2026',
+        url: 'https://within-one.vercel.app/',
+        description:
+          'Built a Next.js and TypeScript app that finds places to visit within a time budget, allowing for the trip there, the visit, and the trip back.',
+        bullets: [
+          'Integrated the Google Maps Isochrones API to retrieve GeoJSON boundaries for areas reachable on foot, by bike, or by car.',
+          'Built a grid search that approximates the largest circle that fits inside the isochrone and uses it as the initial Google Places search area.',
+          'Implemented point-in-polygon filtering for Google Places results and displayed the reachable area and matching places on an interactive map.',
+        ],
+        media: [
+          {
+            type: 'image',
+            src: `${import.meta.env.BASE_URL}projects/within-reachability.webp`,
+            caption: 'Within showing a travel-time boundary and 20 dessert spots for a 60-minute plan from Saldanha, Lisbon',
+          },
+        ],
+      },
+      {
         title: 'HomiDrive',
         subtitle: 'Cross-platform private cloud & file transfer',
         period: 'Feb 2026 – Aug 2026',
